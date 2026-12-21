@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-你好，我是aLioth
+你好
 <br>欢迎来到我的网页
 
 

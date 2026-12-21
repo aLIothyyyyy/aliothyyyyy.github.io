@@ -1,6 +1,6 @@
 ---
 permalink: /folders/
-title: "文件夹"
+title: "文件夹 Files"
 author_profile: true
 ---
 

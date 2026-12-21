@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "aLioth的主页"
+title                    : "主页 Home"
 title_separator          : "-"
 name                     : &name "aLioth"
 description              : &description "我的个人主页"   # Update this with a general description of your site, this is the default if not overridden by a page

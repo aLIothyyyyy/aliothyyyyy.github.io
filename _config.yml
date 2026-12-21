@@ -30,7 +30,7 @@ author:
   #location         : "Tokyo-to"
   #employer         : "USTC"
   uri              : # URL
-  email            : "3904458635@qq.com" 
+  #email            : "" 
 
   # Academic websites
   academia         : # URL

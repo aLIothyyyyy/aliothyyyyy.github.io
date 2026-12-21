@@ -4,3 +4,6 @@ main:
 
   - title: "文件夹"
     url: /folders/
+
+  - title: "动态 Updates"
+    url: /moments/

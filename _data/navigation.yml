@@ -1,9 +1,9 @@
 main:
-  - title: "联系方式"
+  - title: "联系方式 Contact Information"
     url: /contact/
 
-  - title: "文件夹"
+  - title: "文件夹 Files"
     url: /folders/
 
-  - title: "动态 Updates"
+  - title: "动态 Moments"
     url: /moments/

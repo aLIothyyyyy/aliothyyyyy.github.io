@@ -8,7 +8,7 @@ author_profile: true
 
 ## 📁 中学 My High School Life 
 
-暂无文件。
+- [语文课前三分钟——太宰治（Chinese Class 3-Minute Talk: Osamu Dazai）](/files/语文课前三分钟--太宰治2026.12.21.pptx)
 
 ## 📁 CPhO
 

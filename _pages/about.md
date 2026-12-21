@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "aLioth-MiyazakiRyu"
 author_profile: true
 redirect_from: 
   - /about/
@@ -10,5 +10,4 @@ redirect_from:
 你好，我是aLioth
 欢迎来到我的网页
 
----
 

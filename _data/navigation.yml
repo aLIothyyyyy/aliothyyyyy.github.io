@@ -1,3 +1,6 @@
 main:
   - title: "联系方式"
     url: /contact/
+
+  - title: "文件夹"
+    url: /folders/

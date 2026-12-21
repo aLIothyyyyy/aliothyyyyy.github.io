@@ -79,6 +79,16 @@
     .page,
     .archive { padding: 1.25em; border-radius: 14px; }
   }
+  /* 头像固定为正方形，居中裁切，不再拉成椭圆 */
+  @media (min-width: 925px) {
+    .author__avatar img {
+      width: 175px;
+      height: 175px;
+      max-width: 175px;
+      object-fit: cover;
+      object-position: center;
+    }
+  }
 </style>
 <script>
   (function () {

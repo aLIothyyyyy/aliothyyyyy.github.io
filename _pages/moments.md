@@ -11,4 +11,4 @@ author_profile: true
 
 
 ## 2026-12-21
-2026年12月21日，DSH花了5块钱，搞了这个网站。挺好的。
+2026年12月21日，DSH花了5块钱，搞了这个网站。挺好的。<br>On December 21, 2026, I used DSH to build this website for just 5 yuan. It turned out pretty nice.<br>2026年12月21日、DSHを使って5元でこのウェブサイトを作りました。なかなかいい感じです

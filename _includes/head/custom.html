@@ -22,4 +22,112 @@
 <link rel="icon" href="{{ base_path }}/images/favicon.ico"/>
 <meta name="theme-color" content="var(--global-bg-color)"/>
 
+
+
+<!-- ===== 全站随机背景 开始 ===== -->
+<style>
+  html { background-color: #e9e5df; }
+  body {
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+
+  #site-background {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 0;
+    background-color: #e9e5df;
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    pointer-events: none;
+  }
+
+  #site-background::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(180deg, rgba(250, 248, 245, .62) 0%, rgba(250, 248, 245, .78) 100%);
+  }
+
+  #main { position: relative; z-index: 1; }
+
+  .masthead {
+    background: rgba(255, 255, 255, .82) !important;
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+    backdrop-filter: blur(14px) saturate(140%);
+  }
+  .masthead__menu-item { background-color: transparent !important; }
+
+  .page,
+  .archive {
+    background: rgba(255, 255, 255, .76);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    border-radius: 18px;
+    box-shadow: 0 12px 40px rgba(31, 41, 55, .10);
+    padding: 2em 2.2em;
+  }
+
+  @media (max-width: 768px) {
+    .page,
+    .archive { padding: 1.25em; border-radius: 14px; }
+  }
+</style>
+<script>
+  (function () {
+    var backgrounds = [
+      "/images/amiya.jpeg",
+      "/images/拉普兰德.jpeg",
+      "/images/amiya陈.jpeg",
+      "/images/陈.png",
+      "/images/陈诀.png",
+      "/images/陈千语佩丽卡管理员.jpeg",
+      "/images/陈千羽.png",
+      "/images/拉普兰德.png"
+    ];
+
+    function pickIndex() {
+      var total = backgrounds.length;
+      var index = Math.floor(Math.random() * total);
+
+      try {
+        var raw = window.sessionStorage.getItem("site-bg-last");
+        var last = raw === null ? -1 : Number(raw);
+        if (total > 1 && index === last) {
+          index = (index + 1 + Math.floor(Math.random() * (total - 1))) % total;
+        }
+        window.sessionStorage.setItem("site-bg-last", String(index));
+      } catch (e) {}
+
+      return index;
+    }
+
+    function applyBackground() {
+      var box = document.getElementById("site-background");
+      if (!box) {
+        box = document.createElement("div");
+        box.id = "site-background";
+        box.setAttribute("aria-hidden", "true");
+        document.body.insertBefore(box, document.body.firstChild);
+      }
+
+      var path = backgrounds[pickIndex()];
+      box.style.backgroundImage = 'url("' + encodeURI(path) + '")';
+    }
+
+    document.addEventListener("DOMContentLoaded", applyBackground);
+    window.addEventListener("pageshow", function (event) {
+      if (event.persisted) applyBackground();
+    });
+  })();
+</script>
+<!-- ===== 全站随机背景 结束 ===== -->
+
 <!-- end custom head snippets -->

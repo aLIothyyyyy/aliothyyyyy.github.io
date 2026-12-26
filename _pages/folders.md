@@ -14,6 +14,6 @@ author_profile: true
 
 - [波动光学引论-DSH讲义](/files/现代光学基础-波动光学引论-DSH版讲义.pdf)
 
-## 📁 棍母 Gunmu
+## 📁 棍母 OttoMother
 
 棍母 Nothing yet
